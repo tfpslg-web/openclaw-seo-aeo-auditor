@@ -1,0 +1,23 @@
+{
+  "id": "seo-aeo-auditor",
+  "name": "SEO & AEO Site Auditor",
+  "description": "Read-only OpenClaw plugin tools to verify AI crawler permissions in robots.txt and detect duplicate JSON-LD keys in static HTML before deploy.",
+  "version": "0.2.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "activation": {
+    "onStartup": true,
+    "onCapabilities": [
+      "tool"
+    ]
+  },
+  "contracts": {
+    "tools": [
+      "seo_aeo_check_ai_crawlers",
+      "seo_aeo_validate_jsonld"
+    ]
+  }
+}
