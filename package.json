@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-plugin-seo-aeo-auditor",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Read-only OpenClaw plugin for AI crawler robots.txt checks and duplicate JSON-LD key validation.",
+  "files": [
+    "index.js",
+    "auditor.py",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.5.17"
+  },
+  "scripts": {
+    "plugin:validate": "openclaw plugins validate --entry ./index.js"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}
